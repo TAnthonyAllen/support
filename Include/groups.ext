@@ -642,6 +642,8 @@ external GroupRules.h
     extern GroupItem    processAction(GroupItem field);
     extern int          processCode(GroupItem field,GroupItem holder);
     extern GroupItem    processFlags(GroupItem input);
+    extern GroupItem    pushInputField(GroupItem source);
+    extern GroupItem    popInputField(GroupItem input);
     extern GroupItem    quoted(GroupItem input);
     extern GroupItem    refuse(GroupItem subject,String why);
     extern GroupItem    runLeafParse(GroupItem field);
