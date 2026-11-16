@@ -569,6 +569,8 @@ external GroupRules.h
     extern GroupItem    jitShowRecord(GroupItem field);
     extern int          jitRunAction(GroupItem action);
     extern GroupItem    jitterRule(GroupItem input);
+    extern GroupItem    compileIR(GroupItem field);
+    extern GroupItem    callIR(GroupItem field);
     extern int          jitRunIfTest(GroupItem field);
     extern GroupItem    jitSeedField(GroupItem token);
     extern GroupItem    jitSeedLiteral(GroupItem token);
