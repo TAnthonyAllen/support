@@ -193,8 +193,6 @@ external Layout extends View implements WindowDelegate OC
 GroupItem       base,
                 selection;
 Path            layoutPath;
-Color           strokeColor,
-                textColor;
 }
 
 external GroupDraw
@@ -710,14 +708,8 @@ external Layout extends View implements WindowDelegate
 {
 GroupItem       base,
                 selection;
-TextCell        cell;
-TextField       textField;
 Path            layoutPath;
-Stylish         style;
 Frame           frame;
-    void    displayCell();
-    void    displayImage();
-    void    displayText();
     void    drawRect(Frame r);
     Layout  init(GroupItem field);
     Point   invertY(Point point);
