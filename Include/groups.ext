@@ -501,7 +501,7 @@ external GroupRules.h
     extern GroupItem    appendGroup(GroupItem input,GroupItem FormaT,Buffer buffer);
     extern GroupItem    appendGroupValue(int value,GroupItem FormaT,Buffer buffer);
     extern GroupItem    cLEAR(GroupItem input);
-    extern int          closeFile(GroupItem bufField);
+    extern GroupItem    closeFile(GroupItem bufField);
     extern GroupItem    compile(GroupItem field);
     extern GroupItem    compileIn(GroupItem input);
     extern GroupItem    copyOf(GroupItem grup);
